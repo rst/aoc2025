@@ -62,7 +62,7 @@ fn is_bad2(num: u64) -> bool {
     }
 }
 
-pub fn day2(input: &str) {
+pub fn solve(input: &str) {
     let ranges = input.trim();
     let mut part1: u64 = 0;
     let mut part2: u64 = 0;

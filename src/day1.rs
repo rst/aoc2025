@@ -1,4 +1,4 @@
-pub fn day1(input: &str) {
+pub fn solve(input: &str) {
     let mut pos: i32 = 50;
     let mut zero_count: i32 = 0;
     let mut cross_count: i32 = 0;
