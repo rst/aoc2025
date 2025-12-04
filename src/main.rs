@@ -17,6 +17,12 @@ pub mod day12;
 
 fn main() {
     let args: Vec<String> = env::args().collect();
+
+    if args.len() != 3 {
+        println!("Usage: cargo run daynum filename");
+        std::process::exit(2);
+    }
+
     let day_num = &args[1];
     let filename = &args[2];
     let input = fs::read_to_string(filename)
